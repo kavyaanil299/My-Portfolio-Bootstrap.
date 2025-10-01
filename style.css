@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(images/5429296.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  margin-top: 56px;
+  color: aqua;
+}
+
+
+.card1 {
+  background-color: #1c2937;
+  color: white;
+  padding: 1.25rem;
+  margin: 0.937rem;
+  border-radius: 0.625rem;
+  box-shadow: 0 0.25rem 0.5rem 0 rgba(66, 65, 65, 0.2);
+  transition: 0.3s;
+}
+
+.card2 {
+  background-color: #1c2937;
+  color: white;
+  padding: 1.25rem;
+  margin: 0.937rem;
+  border-radius: 0.625rem;
+  box-shadow: 0 0.25rem 0.5rem 0 rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+footer {
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
